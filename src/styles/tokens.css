@@ -1,0 +1,20 @@
+@font-face {
+  font-family: 'Kosugi';
+  src: local('Kosugi-Regular'), local('Kosugi Regular'), local('Kosugi');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --paper: #f7f4ef;
+  --ink: #000000;
+  --muted-ink: #544e4b;
+  --placeholder: #d9d9d9;
+  --white: #ffffff;
+  --transparent-white: #ffffff00;
+  --font-display: 'Kosugi', 'Courier New', monospace;
+  --font-condensed: 'Kosugi', 'Courier New', monospace;
+  --space-page: clamp(18px, 4vw, 130px);
+  --page-width: 1280px;
+}

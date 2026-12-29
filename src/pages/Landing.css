@@ -1,0 +1,192 @@
+.landing {
+  width: 100%;
+  max-width: var(--page-width);
+  margin: 0 auto;
+}
+
+.landing--desktop {
+  margin-bottom: 0;
+}
+
+.hero {
+  position: relative;
+  background-image: url('../assets/hero-bg.png');
+  background-position: center;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.hero__headline,
+.hero__experience,
+.bio ul,
+.bio li,
+.projects h2 {
+  margin: 0;
+}
+
+.hero--desktop {
+  width: calc(100% - 16px);
+  height: 658px;
+  margin: 14px 8px 0;
+}
+
+.hero--desktop .hero__headline {
+  position: absolute;
+  top: 89px;
+  left: 8%;
+  width: 492px;
+  font-size: 50px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.hero--desktop .hero__globe {
+  position: absolute;
+  top: 160px;
+  left: 50%;
+  width: 42%;
+  transform: translateX(-50%);
+}
+
+.hero--desktop .hero__experience {
+  position: absolute;
+  top: 480px;
+  right: 8%;
+  display: grid;
+  width: min(513px, 45%);
+  min-width: 0;
+  text-align: right;
+  font-size: 45px;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.hero--desktop .hero__experience span {
+  display: block;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.bio--desktop {
+  position: relative;
+  width: 80%;
+  height: 173px;
+  margin: 67px auto 0;
+}
+
+.bio--desktop ul {
+  width: 82%;
+  padding-left: 45px;
+  font-size: 30px;
+  line-height: 31px;
+  letter-spacing: -0.06em;
+}
+
+.bio--desktop li {
+  margin-bottom: 0;
+}
+
+.bio__portrait {
+  display: block;
+  overflow: hidden;
+}
+
+.bio--desktop .bio__portrait {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 156px;
+  height: 156px;
+}
+
+.bio__portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.projects--desktop {
+  display: flex;
+  justify-content: space-between;
+  width: 82%;
+  min-height: 649px;
+  margin: 45px auto 0;
+  padding-bottom: 60px;
+}
+
+.hero--mobile {
+  width: calc(100% - 16px);
+  height: 658px;
+  margin: -39px 8px 0;
+}
+
+.hero--mobile .hero__headline {
+  position: absolute;
+  top: 125px;
+  left: 18px;
+  width: 207px;
+  font-size: 35px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.hero--mobile .globe {
+  position: absolute;
+  top: 195px;
+  left: 44px;
+  width: calc(100% - 88px);
+  max-width: 313px;
+}
+
+.hero--mobile .hero__experience {
+  position: absolute;
+  top: 477px;
+  right: 30px;
+  display: grid;
+  width: 216px;
+  text-align: right;
+  font-size: 35px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.hero--mobile .hero__experience span {
+  display: block;
+}
+
+.bio--mobile {
+  position: relative;
+  width: calc(100% - 16px);
+  height: 301px;
+  margin: 29px 8px 0;
+}
+
+.bio--mobile ul {
+  width: 366px;
+  max-width: 100%;
+  padding-left: 37.5px;
+  font-size: 25px;
+  line-height: 31px;
+  letter-spacing: -0.06em;
+}
+
+.bio--mobile .bio__portrait {
+  position: absolute;
+  top: 175px;
+  left: 141px;
+  width: 103px;
+  height: 103px;
+}
+
+.projects--mobile {
+  display: grid;
+  gap: 29px;
+  width: calc(100% - 16px);
+  height: 762px;
+  margin: 0 auto 11px;
+  padding-top: 31px;
+}

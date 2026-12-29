@@ -1,0 +1,121 @@
+.nav {
+  position: relative;
+  z-index: 20;
+  width: 100%;
+  font-family: var(--font-display);
+  color: var(--muted-ink);
+}
+
+.nav--desktop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  max-width: var(--page-width);
+  height: 98px;
+  margin: 0 auto;
+  padding: 17px clamp(26px, 4vw, 74px) 0;
+  background: linear-gradient(to bottom, white 0%, #ffffff00 83.654%);
+}
+
+.nav__brand {
+  display: flex;
+  align-items: center;
+  height: 51px;
+  gap: 29px;
+  font-size: 21px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+
+.nav__logo-placeholder {
+  width: 57px;
+  height: 51px;
+  flex: 0 0 auto;
+  background: var(--placeholder);
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(24px, 4.8vw, 61px);
+  width: min(62%, 680px);
+  height: 51px;
+  padding-top: 0;
+  font-size: 21px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.nav--mobile {
+  height: 61px;
+  padding: 16px 12px 0;
+  background: linear-gradient(to bottom, #ffffff00 0%, white 82%);
+}
+
+.nav__brand--mobile {
+  gap: 9px;
+  font-size: 25px;
+  color: var(--ink);
+}
+
+.nav__brand--mobile .nav__logo-placeholder {
+  width: 28px;
+  height: 28px;
+}
+
+.nav__menu-button {
+  position: absolute;
+  top: 23px;
+  right: 26px;
+  width: 39px;
+  height: 15px;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.nav__menu-button img {
+  width: 39px;
+  height: 15px;
+  transition: transform 180ms ease;
+}
+
+.nav__menu-button.is-open img {
+  transform: rotate(180deg);
+}
+
+.nav__mobile-menu {
+  position: absolute;
+  top: 61px;
+  right: 12px;
+  display: grid;
+  gap: 10px;
+  min-width: 130px;
+  padding: 16px 18px;
+  background: white;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-8px);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.nav__mobile-menu.is-open {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

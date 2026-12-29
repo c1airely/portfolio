@@ -1,0 +1,119 @@
+.project-card {
+  display: block;
+  overflow: hidden;
+  background: white;
+  color: var(--ink);
+}
+
+.project-card--desktop {
+  position: relative;
+  display: grid;
+  grid-template-rows: 276px auto;
+  gap: 11px;
+  width: calc(50% - 15.5px);
+  min-height: 431px;
+  height: auto;
+  padding: 26px 43px 26px;
+  overflow: hidden;
+}
+
+.project-card--desktop .project-card__image-placeholder {
+  position: static;
+  width: 100%;
+  height: 276px;
+  background: var(--placeholder);
+}
+
+.project-card--desktop .project-card__details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto auto;
+  gap: 16px 20px;
+  justify-content: space-between;
+  align-items: baseline;
+  min-width: 0;
+}
+
+.project-card--desktop .project-card__title {
+  grid-column: 1;
+  grid-row: 1;
+  font-size: 30px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  align-self: baseline;
+}
+
+.project-card--desktop .project-card__date,
+.project-card--desktop .project-card__figure {
+  font-family: var(--font-condensed);
+  font-size: 18px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.project-card--desktop .project-card__date {
+  grid-column: 1;
+  grid-row: 2;
+  width: auto;
+  min-width: 0;
+  max-width: 100%;
+  margin-top: 0;
+}
+
+.project-card--desktop .project-card__figure {
+  grid-column: 2;
+  grid-row: 1;
+  width: auto;
+  max-width: 100%;
+  text-align: right;
+  align-self: baseline;
+}
+
+.project-card--mobile {
+  position: relative;
+  width: 100%;
+  height: 264px;
+}
+
+.project-card--mobile .project-card__image-placeholder {
+  position: absolute;
+  left: 16px;
+  top: 7px;
+  width: 211px;
+  height: 225px;
+  background: var(--placeholder);
+}
+
+.project-card--mobile .project-card__title {
+  position: absolute;
+  top: 13px;
+  left: 235px;
+  width: 149px;
+  font-size: 30px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.project-card--mobile .project-card__date {
+  position: absolute;
+  left: 16px;
+  top: 232px;
+  font-family: var(--font-condensed);
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.project-card--mobile .project-card__figure {
+  position: absolute;
+  right: 37px;
+  top: 229px;
+  font-family: var(--font-condensed);
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
